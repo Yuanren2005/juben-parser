@@ -1,0 +1,44 @@
+{
+  "name": "script-structure-analyzer",
+  "version": "1.0.0",
+  "description": "剧本/小说角色时间轴结构解析桌面应用",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64 --dir",
+    "portable": "electron-builder --win --x64"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@electron/packager": "^20.3.0",
+    "electron": "45.5.0",
+    "electron-builder": "26.4.0"
+  },
+  "build": {
+    "appId": "com.local.script-analyzer",
+    "productName": "剧本解析",
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "samples/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "剧本解析_便携版.exe"
+    },
+    "directories": {
+      "output": "dist"
+    }
+  }
+}

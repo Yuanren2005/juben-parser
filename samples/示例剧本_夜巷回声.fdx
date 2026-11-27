@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FinalDraft DocumentType="Script" Version="2">
+  <Content>
+    <Paragraph Type="Scene Heading"><Text>INT. 老巷入口 - 深夜</Text></Paragraph>
+    <Paragraph Type="Action"><Text>雨水顺着屋檐滴落，巷口的路灯忽明忽暗。</Text></Paragraph>
+    <Paragraph Type="Character"><Text>沈砚</Text></Paragraph>
+    <Paragraph Type="Dialogue"><Text>这封信上写的就是这里。</Text></Paragraph>
+    <Paragraph Type="Character"><Text>陆知夏</Text></Paragraph>
+    <Paragraph Type="Dialogue"><Text>你确定？这地方连导航都搜不到。</Text></Paragraph>
+    <Paragraph Type="Scene Heading"><Text>INT. 裁缝铺 - 深夜</Text></Paragraph>
+    <Paragraph Type="Action"><Text>周叔从阴影里站起，缝纫机发出咔哒声。</Text></Paragraph>
+    <Paragraph Type="Character"><Text>周叔</Text></Paragraph>
+    <Paragraph Type="Dialogue"><Text>你们不该来。</Text></Paragraph>
+    <Paragraph Type="Scene Heading"><Text>INT. 阁楼 - 凌晨</Text></Paragraph>
+    <Paragraph Type="Action"><Text>沈砚发现一箱旧信件，上面全是同一个名字。</Text></Paragraph>
+    <Paragraph Type="Character"><Text>陆知夏</Text></Paragraph>
+    <Paragraph Type="Dialogue"><Text>原来失踪的人都来过这里。</Text></Paragraph>
+    <Paragraph Type="Scene Heading"><Text>EXT. 老巷口 - 清晨</Text></Paragraph>
+    <Paragraph Type="Action"><Text>晨雾散去，真相终于能见光了。</Text></Paragraph>
+    <Paragraph Type="Dialogue"><Text>结局 A：真相大白。</Text></Paragraph>
+  </Content>
+</FinalDraft>

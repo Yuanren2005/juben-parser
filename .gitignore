@@ -1,0 +1,14 @@
+# 依赖与打包产物（体积大，不入库）
+node_modules/
+release/
+release_v*/
+dist/
+*.zip
+
+# 本地临时/调试文件
+.edge-tmp/
+cdp-shot.js
+
+# 截图预览（可选保留，按需取消注释）
+# preview*.png
+# desktop-preview.png
